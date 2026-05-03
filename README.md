@@ -122,7 +122,9 @@ In addition, you must ensure that the AI is not sending any command that could h
 
 ## Zsh, fish...
 
-I'm sorry, I'm pretty sure it doesn't work on these shells. You can fork the repository and try to adapt.
+**Zsh is supported**, including Oh My Zsh. Source the script the same way as Bash.
+
+Fish is not supported. You can fork the repository and try to adapt.
 I will be glad to mention your project here, or to integrate your work.
 
 ## Speclial thanks
